@@ -1,0 +1,5 @@
+{
+  "name": "NoteBridge",
+  "description": "A music sheet translation and virtual piano app. Translate piano sheets to handpan notation and visualize notes in real-time.",
+  "requestFramePermissions": ["microphone"]
+}
